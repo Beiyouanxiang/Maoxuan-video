@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Rendered video outputs & preview stills (large binary files)
+out/
+.remotion/
+
+# Temporary audio segments & uncompressed wav
+public/audio/_segments/
+*.wav
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

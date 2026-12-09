@@ -1,0 +1,289 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "voice": "zh-CN-YunjianNeural",
+  "audioFile": "audio/narration_full.mp3",
+  "totalDurationSec": 217.275,
+  "totalFrames": 6518,
+  "scenes": [
+    {
+      "id": "act1_crisis",
+      "act": "第一幕",
+      "title": "1930 · 本本主义危机",
+      "image": "images/shot1_dogmatism.jpg",
+      "startSec": 0.6,
+      "endSec": 40.7,
+      "durationSec": 40.1,
+      "startFrame": 18,
+      "durationInFrames": 1203,
+      "lineCount": 3
+    },
+    {
+      "id": "act2a_mao_xunwu",
+      "act": "第二幕",
+      "title": "寻乌县城的“小学生”",
+      "image": "images/shot_mao_xunwu.jpg",
+      "startSec": 40.7,
+      "endSec": 68.296,
+      "durationSec": 27.596,
+      "startFrame": 1221,
+      "durationInFrames": 828,
+      "lineCount": 2
+    },
+    {
+      "id": "act2b_xunwu_data",
+      "act": "第二幕",
+      "title": "《寻乌调查》一线账本",
+      "image": "images/shot2_xunwu_survey.jpg",
+      "startSec": 68.296,
+      "endSec": 92.204,
+      "durationSec": 23.908,
+      "startFrame": 2049,
+      "durationInFrames": 717,
+      "lineCount": 2
+    },
+    {
+      "id": "act3a_mao_writing",
+      "act": "第三幕",
+      "title": "油灯下起草《反对本本主义》",
+      "image": "images/shot_mao_writing.jpg",
+      "startSec": 92.204,
+      "endSec": 104.184,
+      "durationSec": 11.98,
+      "startFrame": 2766,
+      "durationInFrames": 360,
+      "lineCount": 1
+    },
+    {
+      "id": "act3b_quotes",
+      "act": "第三幕",
+      "title": "原文核心精要",
+      "image": "images/shot3_investigation.jpg",
+      "startSec": 104.184,
+      "endSec": 143.488,
+      "durationSec": 39.304,
+      "startFrame": 3126,
+      "durationInFrames": 1179,
+      "lineCount": 4
+    },
+    {
+      "id": "act4_concept_flow",
+      "act": "第四幕",
+      "title": "方法论可视化 · 实事求是",
+      "image": null,
+      "startSec": 143.488,
+      "endSec": 168.472,
+      "durationSec": 24.984,
+      "startFrame": 4305,
+      "durationInFrames": 749,
+      "lineCount": 3
+    },
+    {
+      "id": "act5a_takeaway_card",
+      "act": "第五幕",
+      "title": "一页总结 · 学习心得",
+      "image": null,
+      "startSec": 168.472,
+      "endSec": 207.76,
+      "durationSec": 39.288,
+      "startFrame": 5054,
+      "durationInFrames": 1179,
+      "lineCount": 4
+    },
+    {
+      "id": "act5b_ending",
+      "act": "尾声",
+      "title": "迈开你的两脚",
+      "image": "images/shot5_yanan_lamp.jpg",
+      "startSec": 207.76,
+      "endSec": 217.275,
+      "durationSec": 9.052,
+      "startFrame": 6233,
+      "durationInFrames": 285,
+      "lineCount": 1
+    }
+  ],
+  "subtitles": [
+    {
+      "sceneId": "act1_crisis",
+      "lineIndex": 0,
+      "text": "1930年春天，赣南闽西的群山之间，红四军刚在古田会议确立了建党建军原则，却立刻撞上了一堵看不见的墙。",
+      "startSec": 0.6,
+      "endSec": 12.336,
+      "startFrame": 18,
+      "endFrame": 370
+    },
+    {
+      "sceneId": "act1_crisis",
+      "lineIndex": 1,
+      "text": "当时，党内和红军里流行一种风气：不少干部把苏联的城市暴动经验、把上级发来的文件当成金科玉律——以为上了书的就是对的。",
+      "startSec": 12.616,
+      "endSec": 24.952,
+      "startFrame": 378,
+      "endFrame": 749
+    },
+    {
+      "sceneId": "act1_crisis",
+      "lineIndex": 2,
+      "text": "可他们根本不了解中国农村的真实账本。土地怎么分、集市上的小商贩该不该没收，全凭书本一刀切，搞得集市冷清、群众疏离，革命屡屡碰壁。",
+      "startSec": 25.232,
+      "endSec": 39.8,
+      "startFrame": 757,
+      "endFrame": 1194
+    },
+    {
+      "sceneId": "act2a_mao_xunwu",
+      "lineIndex": 0,
+      "text": "1930年5月，红四军进驻江西寻乌县城。37岁的毛泽东没有关在屋里拍脑袋写决议。",
+      "startSec": 40.7,
+      "endSec": 50.18,
+      "startFrame": 1221,
+      "endFrame": 1505
+    },
+    {
+      "sceneId": "act2a_mao_xunwu",
+      "lineIndex": 1,
+      "text": "他花了十几天时间，把县城里最普通的十一个人——老秀才、杂货店伙计、手工业者、穷苦农民和当地干部——请到一张木桌旁，自称小学生，像记流水账一样把整座县城拆解到底。",
+      "startSec": 50.46,
+      "endSec": 67.596,
+      "startFrame": 1514,
+      "endFrame": 2028
+    },
+    {
+      "sceneId": "act2b_xunwu_data",
+      "lineIndex": 0,
+      "text": "城里有五家盐店，一年卖十万块银元；市面上流通着一百三十一种洋货；连豆腐干一角钱买几块、小商贩和大地主究竟有什么区别，全都一笔一笔记了下来。",
+      "startSec": 68.296,
+      "endSec": 82.984,
+      "startFrame": 2049,
+      "endFrame": 2490
+    },
+    {
+      "sceneId": "act2b_xunwu_data",
+      "lineIndex": 1,
+      "text": "这份八万多字的《寻乌调查》，直接纠正了当时对中小工商业者一刀切的错误政策。",
+      "startSec": 83.264,
+      "endSec": 91.304,
+      "startFrame": 2498,
+      "endFrame": 2739
+    },
+    {
+      "sceneId": "act3a_mao_writing",
+      "lineIndex": 0,
+      "text": "正是在这本带着泥土味的社会账本之上，毛泽东连夜写下了一篇里程碑式的短文——后来收进《毛泽东选集》的《反对本本主义》。",
+      "startSec": 92.204,
+      "endSec": 103.484,
+      "startFrame": 2766,
+      "endFrame": 3105
+    },
+    {
+      "sceneId": "act3b_quotes",
+      "lineIndex": 0,
+      "text": "文章开篇第一句就振聋发聩：没有调查，就没有发言权。",
+      "startSec": 104.184,
+      "endSec": 110.112,
+      "startFrame": 3126,
+      "endFrame": 3303
+    },
+    {
+      "sceneId": "act3b_quotes",
+      "lineIndex": 1,
+      "text": "在他看来，调研绝不是走过场。原文里有个极妙的比方：调查就像十月怀胎，解决问题就像一朝分娩。调查就是解决问题。",
+      "startSec": 110.392,
+      "endSec": 122.872,
+      "startFrame": 3312,
+      "endFrame": 3686
+    },
+    {
+      "sceneId": "act3b_quotes",
+      "lineIndex": 2,
+      "text": "离开实际调查，就会产生唯心的工作指导，结果不是机会主义，就是盲动主义。",
+      "startSec": 123.152,
+      "endSec": 130.904,
+      "startFrame": 3695,
+      "endFrame": 3927
+    },
+    {
+      "sceneId": "act3b_quotes",
+      "lineIndex": 3,
+      "text": "马克思主义的本本当然要学，但必须同中国的实际情况相结合——中国革命斗争的胜利，要靠中国同志了解中国情况。",
+      "startSec": 131.184,
+      "endSec": 142.488,
+      "startFrame": 3936,
+      "endFrame": 4275
+    },
+    {
+      "sceneId": "act4_concept_flow",
+      "lineIndex": 0,
+      "text": "把这套思想拆开看，其实是一套极其硬核的认知流程：",
+      "startSec": 143.488,
+      "endSec": 149.224,
+      "startFrame": 4305,
+      "endFrame": 4477
+    },
+    {
+      "sceneId": "act4_concept_flow",
+      "lineIndex": 1,
+      "text": "先沉到一线收集真实的“实事”，再通过系统调查去伪存真地“求”，最终才能提炼出指导行动的“是”。",
+      "startSec": 149.504,
+      "endSec": 159.08,
+      "startFrame": 4485,
+      "endFrame": 4772
+    },
+    {
+      "sceneId": "act4_concept_flow",
+      "lineIndex": 2,
+      "text": "十年后，这套从寻乌泥土里长出来的方法论，在延安凝练成了四个字——实事求是。",
+      "startSec": 159.36,
+      "endSec": 167.472,
+      "startFrame": 4781,
+      "endFrame": 5024
+    },
+    {
+      "sceneId": "act5a_takeaway_card",
+      "lineIndex": 0,
+      "text": "隔着近百年再读《反对本本主义》，它教给我们的不只是历史，而是三条今天依然管用的底层心法：",
+      "startSec": 168.472,
+      "endSec": 178.024,
+      "startFrame": 5054,
+      "endFrame": 5341
+    },
+    {
+      "sceneId": "act5a_takeaway_card",
+      "lineIndex": 1,
+      "text": "第一，警惕现代版的本本主义——再权威的框架、再漂亮的方案，没有一手验证都别盲信；",
+      "startSec": 178.304,
+      "endSec": 187.352,
+      "startFrame": 5349,
+      "endFrame": 5621
+    },
+    {
+      "sceneId": "act5a_takeaway_card",
+      "lineIndex": 2,
+      "text": "第二，把调研当成解题本身——真正的答案不在汇报材料里，而在一线细节里；",
+      "startSec": 187.632,
+      "endSec": 195.672,
+      "startFrame": 5629,
+      "endFrame": 5870
+    },
+    {
+      "sceneId": "act5a_takeaway_card",
+      "lineIndex": 3,
+      "text": "第三，永远结合自己的真实处境做判断，脱离土壤照搬标准答案，往往水土不服。",
+      "startSec": 195.952,
+      "endSec": 204.76,
+      "startFrame": 5879,
+      "endFrame": 6143
+    },
+    {
+      "sceneId": "act5b_ending",
+      "lineIndex": 0,
+      "text": "下一次面对难题，别急着翻标准答案——先迈开双脚，去现场看看。",
+      "startSec": 207.76,
+      "endSec": 214.312,
+      "startFrame": 6233,
+      "endFrame": 6429
+    }
+  ]
+}

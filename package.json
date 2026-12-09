@@ -1,0 +1,22 @@
+{
+  "name": "maoxuan-video",
+  "version": "0.1.0",
+  "private": true,
+  "description": "《反对本本主义》思想可视化视频工程 (Remotion)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "build": "remotion render src/index.ts OpposeBookWorship out/oppose_book_worship.mp4",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.242",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "^4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/web": "0.0.166",
+    "typescript": "5.6.3"
+  }
+}
